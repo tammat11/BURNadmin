@@ -1178,6 +1178,12 @@ button, .btn, .consent { cursor: pointer; }
   color: var(--soft);
 }
 
+.doc__meta {
+  margin: 14px 0 18px;
+  font-size: 13px;
+  color: var(--soft);
+}
+
 .doc__note {
   margin: 18px 0 0;
   padding: 14px 18px;
